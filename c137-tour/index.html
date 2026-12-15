@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C-137 Tour — Межпространственное турагентство</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <!-- Хедер сайта -->
+  <header class="header">
+    <div class="container header-container">
+      <a href="#top" class="logo">C-137 <span>TOUR</span></a>
+      
+      <nav class="nav" aria-label="Главное меню">
+        <ul class="nav-list">
+          <li><a href="#top" class="nav-link active">Главная</a></li>
+          
+          <!-- Выпадающее меню 1 -->
+          <li class="dropdown">
+            <a href="#tours" class="nav-link">Чилл и еда ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="#modal-2">Планета Океана</a></li>
+              <li><a href="#modal-3">Сычуаньский Рай</a></li>
+              <li><a href="#modal-6">Архив Разума</a></li>
+            </ul>
+          </li>
+
+          <!-- Выпадающее меню 2 -->
+          <li class="dropdown">
+            <a href="#tours" class="nav-link">Драйв и эпик ▾</a>
+            <ul class="dropdown-menu">
+              <li><a href="#modal-1">Мир Кроненбергов</a></li>
+              <li><a href="#modal-4">Цитадель Риков</a></li>
+              <li><a href="#modal-5">Плюмбус-Парк</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#multitour" class="nav-link">Мульти-тур</a></li>
+          <li><a href="#booking" class="nav-link">Заказать портал</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Основной контент -->
+  <main>
+    
+    <!-- Раздел 1: Приветствие и преимущества -->
+    <section id="about" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Путешествия за пределы реальности</h1>
+          <p>Устали от скучных отпусков на Земле? Откройте портал в любую из шести проверенных вселенных. Гарантируем полный заряд портальной пушки, страховку от мутаций и незабываемые эмоции.</p>
+          <a href="#tours" class="btn btn-primary pulse-btn">Выбрать вселенную</a>
+        </div>
+        <div class="hero-image">
+          <img src="img/portal.gif" alt="Светящийся магический портал">
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел 2: Каталог 6 вселенных (Сетка 3x2) -->
+    <section id="tours" class="section">
+      <div class="container">
+        <h2 class="section-title">Популярные вселенные</h2>
+        <p class="section-subtitle">Нажмите «Подробнее», чтобы открыть полную программу и стоимость</p>
+
+        <div class="tours-grid">
+          <!-- Карточка 1 -->
+          <article class="card badge-extreme">
+            <img src="img/tour1.jpg" alt="Джунгли измерения Кроненбергов">
+            <div class="card-body">
+              <span class="category">Экстрим</span>
+              <h3>Измерение Кроненбергов</h3>
+              <p>Сафари на бронированном вездеходе через постапокалиптические джунгли с гигантскими мутантами.</p>
+              <div class="card-footer">
+                <span class="price">45 000 кр.</span>
+                <a href="#modal-1" class="btn btn-outline">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 2 -->
+          <article class="card">
+            <img src="img/tour2.jpg" alt="Фиолетовый закат над океаном">
+            <div class="card-body">
+              <span class="category">Спокойствие</span>
+              <h3>Планета Тихого Океана</h3>
+              <p>Идеальный курорт без связи и аномалий. Гамак, фиолетовое солнце и шум космического прибоя.</p>
+              <div class="card-footer">
+                <span class="price">30 000 кр.</span>
+                <a href="#modal-2" class="btn btn-outline">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 3 -->
+          <article class="card">
+            <img src="img/tour3.jpg" alt="Космический бургер и соусы">
+            <div class="card-body">
+              <span class="category">Покушать</span>
+              <h3>Сычуаньский Рай</h3>
+              <p>Безлимитная дегустация легендарного сычуаньского соуса, глазных хлопьев и галактических бургеров.</p>
+              <div class="card-footer">
+                <span class="price">35 000 кр.</span>
+                <a href="#modal-3" class="btn btn-outline">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 4 -->
+          <article class="card badge-hit">
+            <img src="img/tour4.jpg" alt="Неоновые небоскребы Цитадели">
+            <div class="card-body">
+              <span class="category">Эпичность</span>
+              <h3>Цитадель Риков</h3>
+              <p>Гигантские небоскребы, парады портальных технологий и главные монументы всей мультивселенной.</p>
+              <div class="card-footer">
+                <span class="price">50 000 кр.</span>
+                <a href="#modal-4" class="btn btn-outline">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 5 -->
+          <article class="card">
+            <img src="img/tour5.jpg" alt="Экзотические инопланетные существа">
+            <div class="card-body">
+              <span class="category">Существа</span>
+              <h3>Заповедник «Плюмбус-Парк»</h3>
+              <p>Знакомство с говорящими космическими хомяками и звездными змеями за надежным силовым полем.</p>
+              <div class="card-footer">
+                <span class="price">38 000 кр.</span>
+                <a href="#modal-5" class="btn btn-outline">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Карточка 6 -->
+          <article class="card">
+            <img src="img/tour6.jpg" alt="Футуристическая научная лаборатория">
+            <div class="card-body">
+              <span class="category">Знания</span>
+              <h3>Архив Вселенского Разума</h3>
+              <p>Секретные лаборатории, музеи темной материи и мастер-класс по сборке портальной пушки.</p>
+              <div class="card-footer">
+                <span class="price">42 000 кр.</span>
+                <a href="#modal-6" class="btn btn-outline">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел 3: Спецпредложение Мульти-тур -->
+    <section id="multitour" class="section">
+      <div class="container">
+        <div class="multi-banner">
+          <div class="multi-content">
+            <span class="badge-special">Всё включено • Хит сезона</span>
+            <h2>Мульти-тур «Гранд-Портал 360»</h2>
+            <p>Не можете выбрать одну вселенную? Посетите все шесть миров за три насыщенных дня! В стоимость входит безлимитный заряд портальной пушки, сопровождение личного гения-ученого и защита от временных парадоксов.</p>
+            <p class="multi-price">Спеццена: <strong>149 000 кр.</strong> вместо 240 000 кр.</p>
+            <a href="#booking" class="btn btn-primary">Забронировать Мульти-тур</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел 4: Отзывы туристов -->
+    <section id="reviews" class="section">
+      <div class="container">
+        <h2 class="section-title">Отзывы выживших туристов</h2>
+        <div class="reviews-grid">
+
+          <article class="review-card">
+            <h3>Морти С., 14 лет</h3>
+            <p>«О боже, в Измерении Кроненбергов было страшно, но наш гид вовремя открыл портал! А вот в Сычуаньском Раю я съел три ведра наггетсов, это было круто».</p>
+          </article>
+          <article class="review-card">
+            <h3>Саммер С., 17 лет</h3>
+            <p>«Планета Тихого Океана — топ для фоток. Правда, там не ловит Wi-Fi, зато я наконец-то выспалась и отдохнула от семейных разборок».</p>
+          </article>
+          <article class="review-card">
+            <h3>Птичья Личность</h3>
+            <p>«В брачный сезон мы с невестой выбрали Мульти-тур. Организация на высоте, пушка ни разу не дала сбой. Рекомендую всем существам галактики».</p>
+          </article>
+        </div>
+                <!-- Кнопка и форма добавления нового отзыва -->
+        <div class="review-action">
+          <a href="#add-review" class="btn btn-primary">★ Оставить свой отзыв</a>
+        </div>
+
+        <div id="add-review" class="review-form-box">
+          <h3>Поделиться впечатлениями о прыжке</h3>
+          <form action="c137tourportal@gmail.com" method="POST" class="booking-form">
+            <div class="form-group">
+              <label for="rev-name">Ваше имя или прозвище *</label>
+              <input type="text" id="rev-name" name="reviewer_name" placeholder="Например: Рик С-137" required>
+            </div>
+
+            <div class="form-group">
+              <label for="rev-world">Какую вселенную вы посетили?</label>
+              <select id="rev-world" name="reviewed_world">
+                <option value="kronenberg">Измерение Кроненбергов</option>
+                <option value="ocean">Планета Тихого Океана</option>
+                <option value="food">Сычуаньский Рай</option>
+                <option value="citadel">Цитадель Риков</option>
+                <option value="plumbus">Заповедник «Плюмбус-Парк»</option>
+                <option value="archive">Архив Вселенского Разума</option>
+                <option value="multi">Мульти-тур «Гранд-Портал 360»</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="rev-rating">Оценка путешествия</label>
+              <select id="rev-rating" name="rating">
+                <option value="5">★★★★★ — Космический восторг (5/5)</option>
+                <option value="4">★★★★☆ — Выжил и доволен (4/5)</option>
+                <option value="3">★★★☆☆ — Было страшновато (3/5)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="rev-text">Ваш отзыв *</label>
+              <textarea id="rev-text" name="review_text" rows="3" placeholder="Расскажите, как прошёл полёт и понравился ли гид..." required></textarea>
+            </div>
+
+            <div class="form-buttons">
+              <button type="submit" class="btn btn-primary">Опубликовать отзыв</button>
+              <a href="#reviews" class="btn btn-outline">Свернуть</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Раздел 5: Форма обратной связи -->
+    <section id="booking" class="section">
+      <div class="container">
+        <h2 class="section-title">Заказать открытие портала</h2>
+        <p class="section-subtitle">Оставьте заявку, и мы рассчитаем координаты прыжка за 5 минут</p>
+
+        <form action="https://formsubmit.co" method="POST" class="booking-form">
+          <div class="form-group">
+            <label for="user-name">Ваше имя *</label>
+            <input type="text" id="user-name" name="name" placeholder="Например: Морти Смит" required>
+          </div>
+
+          <div class="form-group">
+            <label for="user-email">Ваш E-mail *</label>
+            <input type="email" id="user-email" name="email" placeholder="morty@c137.ru" required>
+          </div>
+
+          <div class="form-group">
+            <label for="user-phone">Межгалактический телефон *</label>
+            <input type="tel" id="user-phone" name="phone" placeholder="+7 (999) 137-00-00" required>
+          </div>
+
+          <div class="form-group">
+            <label for="tour-select">Выберите направление</label>
+            <select id="tour-select" name="tour">
+              <option value="multi">Мульти-тур «Гранд-Портал 360» (Все 6 миров)</option>
+              <option value="kronenberg">Экстрим: Измерение Кроненбергов</option>
+              <option value="ocean">Спокойствие: Планета Тихого Океана</option>
+              <option value="food">Покушать: Сычуаньский Рай</option>
+              <option value="citadel">Эпичность: Цитадель Риков</option>
+              <option value="pets">Существа: Заповедник «Плюмбус-Парк»</option>
+              <option value="science">Знания: Архив Вселенского Разума</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="user-message">Пожелания к прыжку</label>
+            <textarea id="user-message" name="message" rows="4" placeholder="Укажите количество пассажиров или особые пожелания..."></textarea>
+          </div>
+
+          <div class="form-checkbox">
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">Я согласен на обработку данных и ознакомлен с риском превращения в огурчик *</label>
+          </div>
+
+          <div class="form-buttons">
+            <button type="submit" class="btn btn-primary">Отправить заявку</button>
+            <button type="reset" class="btn btn-outline">Очистить</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Модальные окна с подробностями туров (работают на :target без JS) -->
+    <!-- Полноценные карточки-страницы туров (:target без JS) -->
+  <div id="modal-1" class="modal">
+    <div class="modal-page">
+      <a href="#tours" class="modal-close" aria-label="Закрыть">&times;</a>
+      <img src="img/tour1.jpg" alt="Измерение Кроненбергов" class="modal-banner">
+      <div class="modal-body">
+        <span class="category">Экстрим • Уровень опасности: Высокий</span>
+        <h3>Измерение Кроненбергов — Полная программа</h3>
+        <p class="modal-intro">Экспедиция для тех, кому не хватает адреналина в обычной реальности. Вы пересечёте постапокалиптические джунгли на титановом вездеходе и переночуете в защищённом подземном бункере.</p>
+        
+        <h4>Программа путешествия по дням</h4>
+        <ul class="modal-list">
+          <li><strong>День 1:</strong> Прыжок через портал на базу «Аванпост-4», инструктаж по выживанию и выезд на бронированном транспорте в зону мутантов.</li>
+          <li><strong>День 2:</strong> Утренняя фотоохота на гигантских богомолов с безопасной вышки, ужин у костра и возвращение домой.</li>
+        </ul>
+
+        <h4>Что входит в путёвку</h4>
+        <ul class="modal-list">
+          <li>Герметичный защитный скафандр с системой фильтрации воздуха.</li>
+          <li>Страховка от случайных мутаций ДНК и укусов местных существ.</li>
+          <li>Сопровождение вооружённого гида с заряженной портальной пушкой.</li>
+        </ul>
+
+        <div class="modal-footer-bar">
+          <div class="modal-price">Итого: <strong>45 000 кр.</strong></div>
+          <div class="modal-actions">
+            <a href="#tours" class="btn btn-outline">← Назад к турам</a>
+            <a href="#booking" class="btn btn-primary">Оформить</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-2" class="modal">
+    <div class="modal-page">
+      <a href="#tours" class="modal-close" aria-label="Закрыть">&times;</a>
+      <img src="img/tour2.jpg" alt="Планета Тихого Океана" class="modal-banner">
+      <div class="modal-body">
+        <span class="category">Спокойствие • Релакс 100%</span>
+        <h3>Планета Тихого Океана — Полная программа</h3>
+        <p class="modal-intro">Уединённый водный мир без связи, новостей и портальных аномалий. Идеальное место, чтобы выспаться в гамаке под светом трёх фиолетовых лун.</p>
+        
+        <h4>Программа путешествия по дням</h4>
+        <ul class="modal-list">
+          <li><strong>Дни 1–2:</strong> Телепортация прямо на личный пирс бунгало, купание в тёплом биолюминесцентном океане и отдых на пляже.</li>
+          <li><strong>Дни 3–5:</strong> Прогулки на бесшумной лодке, медитации на закате и дегустация экзотических космических фруктов.</li>
+        </ul>
+
+        <h4>Что входит в путёвку</h4>
+        <ul class="modal-list">
+          <li>Проживание в отдельном водном бунгало с панорамным куполом.</li>
+          <li>Генератор абсолютной тишины и блокиратор рабочих сообщений.</li>
+          <li>Безлимитные освежающие коктейли из местной флоры.</li>
+        </ul>
+
+        <div class="modal-footer-bar">
+          <div class="modal-price">Итого: <strong>30 000 кр.</strong></div>
+          <div class="modal-actions">
+            <a href="#tours" class="btn btn-outline">← Назад к турам</a>
+            <a href="#booking" class="btn btn-primary">Оформить</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-3" class="modal">
+    <div class="modal-page">
+      <a href="#tours" class="modal-close" aria-label="Закрыть">&times;</a>
+      <img src="img/tour3.jpg" alt="Сычуаньский Рай" class="modal-banner">
+      <div class="modal-body">
+        <span class="category">Покушать • Всё включено</span>
+        <h3>Сычуаньский Рай — Полная программа</h3>
+        <p class="modal-intro">Гастрономическая столица мультивселенной, где собраны лучшие закусочные из тысячи измерений. Главная точка маршрута — легендарный источник сычуаньского соуса.</p>
+        
+        <h4>Программа путешествия по дням</h4>
+        <ul class="modal-list">
+          <li><strong>День 1:</strong> Экскурсия на секретную фабрику сычуаньского соуса, обед в бургерной «Галактический перекус» и дегустация глазных хлопьев.</li>
+          <li><strong>День 2:</strong> Ужин в ресторане молекулярной кухни на орбите и мастер-класс по приготовлению космических десертов.</li>
+        </ul>
+
+        <h4>Что входит в путёвку</h4>
+        <ul class="modal-list">
+          <li>Браслет безлимитного доступа во все рестораны и фуд-корты планеты.</li>
+          <li>Набор капсул для мгновенного и комфортного пищеварения.</li>
+          <li>Термосумка с набором соусов в подарок с собой.</li>
+        </ul>
+
+        <div class="modal-footer-bar">
+          <div class="modal-price">Итого: <strong>35 000 кр.</strong></div>
+          <div class="modal-actions">
+            <a href="#tours" class="btn btn-outline">← Назад к турам</a>
+            <a href="#booking" class="btn btn-primary">Оформить</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-4" class="modal">
+    <div class="modal-page">
+      <a href="#tours" class="modal-close" aria-label="Закрыть">&times;</a>
+      <img src="img/tour4.jpg" alt="Цитадель Риков" class="modal-banner">
+      <div class="modal-body">
+        <span class="category">Эпичность • Хит продаж</span>
+        <h3>Цитадель Риков — Полная программа</h3>
+        <p class="modal-intro">Главный мегаполис мультивселенной, построенный гениями науки. Вас ждут небоскрёбы до стратосферы, парады портальных технологий и вечерние световые шоу.</p>
+        
+        <h4>Программа путешествия по дням</h4>
+        <ul class="modal-list">
+          <li><strong>День 1:</strong> Обзорная экскурсия на аэротакси, подъём на смотровую площадку Совета и прогулка по площади Изобретений.</li>
+          <li><strong>Дни 2–3:</strong> Посещение завода по производству плюмбусов, музей истории порталов и ночное голографическое шоу.</li>
+        </ul>
+
+        <h4>Что входит в путёвку</h4>
+        <ul class="modal-list">
+          <li>Официальная гостевая виза Цитадели без очередей на таможне.</li>
+          <li>Безлимитный проездной на городское аэротакси.</li>
+          <li>Фирменный значок почётного гостя измерения.</li>
+        </ul>
+
+        <div class="modal-footer-bar">
+          <div class="modal-price">Итого: <strong>50 000 кр.</strong></div>
+          <div class="modal-actions">
+            <a href="#tours" class="btn btn-outline">← Назад к турам</a>
+            <a href="#booking" class="btn btn-primary">Оформить</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-5" class="modal">
+    <div class="modal-page">
+      <a href="#tours" class="modal-close" aria-label="Закрыть">&times;</a>
+      <img src="img/tour5.jpg" alt="Заповедник Плюмбус-Парк" class="modal-banner">
+      <div class="modal-body">
+        <span class="category">Существа • Сафари-парк</span>
+        <h3>Заповедник «Плюмбус-Парк» — Полная программа</h3>
+        <p class="modal-intro">Огромный космический заповедник под открытым небом, где обитают самые добрые и необычные существа из далёких галактик.</p>
+        
+        <h4>Программа путешествия по дням</h4>
+        <ul class="modal-list">
+          <li><strong>День 1:</strong> Прогулка по стеклянным мостам над джунглями и кормление ручных говорящих космических хомяков.</li>
+          <li><strong>День 2:</strong> Наблюдение за миграцией светящихся звёздных китов и фотосессия со смеющимися хамелеонами.</li>
+        </ul>
+
+        <h4>Что входит в путёвку</h4>
+        <ul class="modal-list">
+          <li>Универсальный наушник-переводчик с языка инопланетных животных.</li>
+          <li>Защитное силовое поле индивидуального радиуса.</li>
+          <li>Цифровой фотоальбом со всеми кадрами из поездки.</li>
+        </ul>
+
+        <div class="modal-footer-bar">
+          <div class="modal-price">Итого: <strong>38 000 кр.</strong></div>
+          <div class="modal-actions">
+            <a href="#tours" class="btn btn-outline">← Назад к турам</a>
+            <a href="#booking" class="btn btn-primary">Оформить</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-6" class="modal">
+    <div class="modal-page">
+      <a href="#tours" class="modal-close" aria-label="Закрыть">&times;</a>
+      <img src="img/tour6.jpg" alt="Архив Вселенского Разума" class="modal-banner">
+      <div class="modal-body">
+        <span class="category">Знания • Научный тур</span>
+        <h3>Архив Вселенского Разума — Полная программа</h3>
+        <p class="modal-intro">Закрытый научный комплекс, где хранятся чертежи всех технологий мультивселенной. Идеально для тех, кто хочет разобраться, как устроены порталы.</p>
+        
+        <h4>Программа путешествия по дням</h4>
+        <ul class="modal-list">
+          <li><strong>День 1:</strong> Экскурсия по залам тёмной материи и интерактивная лекция о квантовых скачках между измерениями.</li>
+          <li><strong>Дни 2–3:</strong> Практическое занятие в лаборатории по настройке портальной пушки и тестирование гравитационных ботинок.</li>
+        </ul>
+
+        <h4>Что входит в путёвку</h4>
+        <ul class="modal-list">
+          <li>Пропуск в закрытые лаборатории первого уровня допуска.</li>
+          <li>Памятный сувенир — макет мини-портала на рабочий стол.</li>
+          <li>Именной сертификат исследователя мультивселенной.</li>
+        </ul>
+
+        <div class="modal-footer-bar">
+          <div class="modal-price">Итого: <strong>42 000 кр.</strong></div>
+          <div class="modal-actions">
+            <a href="#tours" class="btn btn-outline">← Назад к турам</a>
+            <a href="#booking" class="btn btn-primary">Оформить</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-2" class="modal">
+    <div class="modal-box">
+      <a href="#tours" class="modal-close" aria-label="Закрыть окно">&times;</a>
+      <h3>Планета Тихого Океана — Полная программа</h3>
+      <p><strong>Длительность:</strong> 5 дней полного релакса.</p>
+      <p><strong>В программе:</strong> проживание в личном бунгало на воде, купание в светящемся ночном океане и медитации под тремя фиолетовыми лунами.</p>
+      <p><strong>В стоимость входит:</strong> телепортация прямо на пляж, фруктовые коктейли, генератор тишины.</p>
+      <p class="modal-price">Стоимость: 30 000 кр.</p>
+      <a href="#booking" class="btn btn-primary">Забронировать этот тур</a>
+    </div>
+  </div>
+
+  <div id="modal-3" class="modal">
+    <div class="modal-box">
+      <a href="#tours" class="modal-close" aria-label="Закрыть окно">&times;</a>
+      <h3>Сычуаньский Рай — Полная программа</h3>
+      <p><strong>Длительность:</strong> 2 дня гастрономического безумия.</p>
+      <p><strong>В программе:</strong> посещение фабрики того самого сычуаньского соуса, ужин в ресторане молекулярной кухни и дегустация редких десертов из 12 галактик.</p>
+      <p><strong>В стоимость входит:</strong> безлимитный доступ ко всем ресторанам, таблетки для супер-пищеварения.</p>
+      <p class="modal-price">Стоимость: 35 000 кр.</p>
+      <a href="#booking" class="btn btn-primary">Забронировать этот тур</a>
+    </div>
+  </div>
+
+  <div id="modal-4" class="modal">
+    <div class="modal-box">
+      <a href="#tours" class="modal-close" aria-label="Закрыть окно">&times;</a>
+      <h3>Цитадель Риков — Полная программа</h3>
+      <p><strong>Длительность:</strong> 3 дня в столице мультивселенной.</p>
+      <p><strong>В программе:</strong> подъем на смотровую площадку Совета Риков, экскурсия на завод по производству плюмбусов и вечернее шоу голограмм.</p>
+      <p><strong>В стоимость входит:</strong> гостевая виза Цитадели, проездной на аэротакси, сувенирный значок.</p>
+      <p class="modal-price">Стоимость: 50 000 кр.</p>
+      <a href="#booking" class="btn btn-primary">Забронировать этот тур</a>
+    </div>
+  </div>
+
+  <div id="modal-5" class="modal">
+    <div class="modal-box">
+      <a href="#tours" class="modal-close" aria-label="Закрыть окно">&times;</a>
+      <h3>Заповедник «Плюмбус-Парк» — Полная программа</h3>
+      <p><strong>Длительность:</strong> 2 дня на природе.</p>
+      <p><strong>В программе:</strong> прогулка по стеклянным мостам над джунглями, кормление ручных космических хомяков и наблюдение за миграцией звездных китов.</p>
+      <p><strong>В стоимость входит:</strong> универсальный переводчик с языка животных, бинокль, фотоальбом.</p>
+      <p class="modal-price">Стоимость: 38 000 кр.</p>
+      <a href="#booking" class="btn btn-primary">Забронировать этот тур</a>
+    </div>
+  </div>
+
+  <div id="modal-6" class="modal">
+    <div class="modal-box">
+      <a href="#tours" class="modal-close" aria-label="Закрыть окно">&times;</a>
+      <h3>Архив Вселенского Разума — Полная программа</h3>
+      <p><strong>Длительность:</strong> 3 дня погружения в науку.</p>
+      <p><strong>В программе:</strong> доступ к закрытым базам данных мультивселенной, лекции лучших ученых и практическое занятие по квантовой телепортации.</p>
+      <p><strong>В стоимость входит:</strong> электронный чип памяти, доступ в лабораторию, сертификат исследователя.</p>
+      <p class="modal-price">Стоимость: 42 000 кр.</p>
+      <a href="#booking" class="btn btn-primary">Забронировать этот тур</a>
+    </div>
+  </div>
+
+  <!-- Футер сайта -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <a href="#top" class="logo">C-137 <span>TOUR</span></a>
+        <p>Официальный оператор межпространственного туризма. Лицензия Совета Риков № 404-137.</p>
+        <p class="copyright">&copy; 2026 Панкова У.А. </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Навигация</h3>
+        <ul class="footer-links">
+          <li><a href="#about">О сервисе</a></li>
+          <li><a href="#tours">Вселенные</a></li>
+          <li><a href="#multitour">Мульти-тур</a></li>
+          <li><a href="#booking">Заказать портал</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Контакты</h3>
+        <p>Адрес: Измерение C-137, Гараж Смитов</p>
+        <p>Телефон: +7 (999) 137-00-00</p>
+        <p>E-mail: c137tourportal@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
