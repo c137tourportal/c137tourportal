@@ -769,26 +769,101 @@ flex-wrap: wrap;
   gap: 14px;
   flex-wrap: wrap;
 }
+/* Экран благодарности с движущимся космическим фоном */
+#thanks.modal {
+  background-color: rgba(24, 43, 35, 0.72);
+  backdrop-filter: blur(4px);
+}
+
 .thanks-page {
+  background: transparent; /* Убираем глухой зеленый фон, оставляем космос */
   display: flex;
   align-items: center;
   justify-content: center;
-  text-align: center;
+  padding: 40px 0;
 }
 
-.thanks-body {
+.thanks-grid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.thanks-info {
+  flex: 1.2;
+  text-align: left;
+}
+
+.thanks-info h3 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 15px 0 20px;
+  color: var(--text-main);
+  text-shadow: 0 0 20px rgba(162, 209, 89, 0.45);
+}
+
+.thanks-character {
+  flex: 1;
   display: flex;
   flex-direction: column;
   align-items: center;
+  position: relative;
+}
+
+/* Комикс-облачко речи от Огурчика Рика */
+.speech-bubble {
+  background: var(--text-main);
+  color: #12211b;
+  font-weight: 800;
+  font-size: 1.15rem;
+  line-height: 1.35;
+  padding: 18px 26px;
+  border-radius: 26px;
+  border: 3px solid var(--portal-light);
+  box-shadow: 0 10px 25px rgba(18, 33, 27, 0.5), 0 0 20px rgba(162, 209, 89, 0.6);
+  position: relative;
+  margin-bottom: 22px;
+  text-align: center;
+  transform: rotate(2deg);
+}
+
+/* Хвостик облачка, указывающий вниз на Огурчика */
+.speech-bubble::after {
+  content: "";
+  position: absolute;
+  bottom: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 18px 16px 0;
+  border-style: solid;
+  border-color: var(--text-main) transparent transparent transparent;
 }
 
 .pickle-img {
-  width: 240px;
+  width: 100%;
+  max-width: 340px; /* Большой Огурчик Рик */
   height: auto;
-  margin-bottom: 24px;
-  border-radius: 20px;
-  filter: drop-shadow(0 0 25px rgba(162, 209, 89, 0.7));
+  border-radius: 24px;
+  filter: drop-shadow(0 0 28px rgba(162, 209, 89, 0.75));
 }
+
+@media (max-width: 768px) {
+  .thanks-grid {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .thanks-info {
+    text-align: center;
+  }
+
+  .thanks-info h3 {
+    font-size: 1.9rem;
+  }
+}
+
 
 /*9. ФУТЕР*/
 .footer {

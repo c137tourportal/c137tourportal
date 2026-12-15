@@ -200,9 +200,7 @@
 
         <div id="add-review" class="review-form-box">
           <h3>Поделиться впечатлениями о прыжке</h3>
-         <form action="https://formsubmit.co/147aab2705ed47dd8ab66251eb07332e" method="POST" class="booking-form">
-  <input type="hidden" name="_next" value="https://c137tourportal.github.io/c137tourportal/#thanks">
-
+         <form action="#thanks" class="booking-form">
             <div class="form-group">
               <label for="rev-name">Ваше имя или прозвище *</label>
               <input type="text" id="rev-name" name="reviewer_name" placeholder="Например: Рик С-137" required>
@@ -250,8 +248,7 @@
         <h2 class="section-title">Заказать открытие портала</h2>
         <p class="section-subtitle">Оставьте заявку, и мы рассчитаем координаты прыжка за 5 минут</p>
 
-        <form action="https://formsubmit.co/147aab2705ed47dd8ab66251eb07332e" method="POST" class="booking-form">
-  <input type="hidden" name="_next" value="https://c137tourportal.github.io/c137tourportal/#thanks">
+        <form action="#thanks" class="booking-form">
           <div class="form-group">
             <label for="user-name">Ваше имя *</label>
             <input type="text" id="user-name" name="name" placeholder="Например: Морти Смит" required>
@@ -498,18 +495,31 @@
       </div>
     </div>
   </div>
-    <!-- Экран благодарности с Огурчиком Риком -->
+     <!-- Экран благодарности с большим Огурчиком Риком и облачком речи -->
   <div id="thanks" class="modal">
     <div class="modal-page thanks-page">
-      <div class="modal-body thanks-body">
-        <img src="img/pickle-rick.png" alt="Огурчик Рик благодарит за заказ" class="pickle-img">
-        <span class="category">Портал заряжен • Заявка принята</span>
-        <h3>Огурчик Рик говорит: «Вабба-лабба-даб-даб! Спасибо за покупку!»</h3>
-        <p class="modal-intro">Твои координаты уже загружены в портальную пушку. Хватай рюкзак, проверяй заряд батареи и готовься к прыжку в выбранную вселенную!</p>
-        <a href="#top" class="btn btn-primary">Вернуться на главный экран</a>
+      <div class="container thanks-grid">
+        
+        <!-- Левая колонка: информация о заявке и кнопка -->
+        <div class="thanks-info">
+          <span class="category">Портал заряжен • Заявка принята</span>
+          <h3>Координаты загружены в пушку!</h3>
+          <p class="modal-intro">Твоя заявка успешно отправлена в центр управления полётами C-137. Проверяй рюкзак, заряжай батареи и готовься к прыжку в выбранную вселенную!</p>
+          <a href="#top" class="btn btn-primary">Вернуться на главный экран</a>
+        </div>
+
+        <!-- Правая колонка: большой Огурчик Рик с облачком речи -->
+        <div class="thanks-character">
+          <div class="speech-bubble">
+            «Вабба-лабба-даб-даб!<br>Спасибо за покупку!»
+          </div>
+          <img src="img/pickle-rick.png" alt="Огурчик Рик благодарит за заказ" class="pickle-img">
+        </div>
+
       </div>
     </div>
   </div>
+
   <!-- Футер сайта -->
   <footer class="footer">
     <div class="container footer-grid">
